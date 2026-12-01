@@ -332,10 +332,38 @@ function Principal() {
                 <h2>Redes sociales</h2>
                 <p className="texto-redes">Comparte el espíritu navideño</p>
                 <ul className="redes1">
-                    <li><a href="https://youtube.com/shorts/y_o4rg7HtTM?si=Y2Ee4TmvO0Opoj4w"><button type="button" className="btn btn-secondary">Youtube</button></a></li>
-                    <li><a href="https://vt.tiktok.com/ZSsmFwydc/"><button type="button" className="btn btn-secondary">TikTok</button></a></li>
-                    <li><a href="https://instagram.com"><button type="button" className="btn btn-secondary">Instagram</button></a></li>
-                    <li><a href="https://facebook.com"><button type="button" className="btn btn-secondary">Facebook</button></a></li>
+                    <li>
+                        <a href="https://youtube.com/shorts/y_o4rg7HtTM?si=Y2Ee4TmvO0Opoj4w">
+                            <button type="button" className="btn btn-secondary boton-red">
+                                <img src="/logoy.jpg" alt="YouTube" className="img-red" />
+                                <span>Youtube</span>
+                            </button>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://vt.tiktok.com/ZSsmFwydc/">
+                            <button type="button" className="btn btn-secondary boton-red">
+                                <img src="/logot.jpg" alt="TikTok" className="img-red" />
+                                <span>TikTok</span>
+                            </button>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#">
+                            <button type="button" className="btn btn-secondary boton-red">
+                                <img src="/logoi.jpg" alt="Instagram" className="img-red" />
+                                <span>Instagram</span>
+                            </button>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#">
+                            <button type="button" className="btn btn-secondary boton-red">
+                                <img src="/logof.jpg" alt="Facebook" className="img-red" />
+                                <span>Facebook</span>
+                            </button>
+                        </a>
+                    </li>
                 </ul>
             </div>
 

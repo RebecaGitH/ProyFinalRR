@@ -103,6 +103,21 @@ body {
     padding: 0;
     list-style: none;
 }
+.boton-red {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-width: 135px;
+}
+
+.img-red {
+    width: 20px;
+    height: 20px;
+    object-fit: contain;
+    display: block;
+    border-radius: 3px;
+}
 
 .footer {
     grid-area: footer;
